@@ -1,0 +1,233 @@
+{
+   "checksum": "bc7e9b7d93bb6d32461da22f9d96c955",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13397899906745210",
+            "date_last_used": "0",
+            "guid": "501dfd2a-c6f9-4e5e-8fe0-f9e28a941a8a",
+            "id": "17",
+            "name": "",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://id.pinterest.com/pin/27725353949778636/",
+            "visit_count": 0
+         }, {
+            "children": [ {
+               "date_added": "13402379287079443",
+               "date_last_used": "13402379322771376",
+               "guid": "ba860fa3-52e0-4856-b507-95ab9d908e1c",
+               "id": "19",
+               "name": "Asset #1",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://tribelio.page/segepoktutorialbio?fbclid=PAZXh0bgNhZW0CMTEAAaemxo9u0CrxOgHnvlq1vRAw5EULfzkgohnOFNpLwAi_mkz9yvm4t6qa0ViutA_aem_Wn7hhCdutoVpZWC6ZaSX1A",
+               "visit_count": 2
+            }, {
+               "date_added": "13405743203838903",
+               "date_last_used": "0",
+               "guid": "47ebb8bb-4a7c-45a3-8a78-a81c83f47c2d",
+               "id": "20",
+               "name": "Photopea | Online Photo Editor",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://www.photopea.com/",
+               "visit_count": 1
+            } ],
+            "date_added": "13402379319279080",
+            "date_last_used": "0",
+            "date_modified": "13405743203838903",
+            "guid": "f13b34a4-21da-49d2-946e-99e82e20d911",
+            "id": "18",
+            "name": "Assets",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "date_added": "13409130112310327",
+            "date_last_used": "0",
+            "guid": "649e5aa7-4b56-4934-99d4-a4d54d777c31",
+            "id": "21",
+            "name": "IT Book 11 - Google Dokumen",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://docs.google.com/document/d/1DNiDqXjrr8YdiC4lhCKjI1AunJ-X_PmOhOtCnmxUQQM/edit?pli=1&tab=t.0#heading=h.u9exrkyld9n9",
+            "visit_count": 1
+         }, {
+            "date_added": "13416981205475422",
+            "date_last_used": "0",
+            "guid": "c05c3381-d114-431a-b7b9-7b55ff0e8650",
+            "id": "9",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13416981205474584",
+            "date_last_used": "0",
+            "guid": "c9c8f75b-9465-441a-a8b4-add7aec664e6",
+            "id": "8",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13416981205473359",
+            "date_last_used": "0",
+            "guid": "7abcd4f1-da91-4bd3-8ab5-43ace078af47",
+            "id": "7",
+            "name": "McAfee",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://consroute.mcafee.com/app?csrc=browserfavaffid=714clicksrc=browserfav",
+            "visit_count": 0
+         } ],
+         "date_added": "13416981205277382",
+         "date_last_used": "0",
+         "date_modified": "13416981205475422",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13349505359290219",
+            "date_last_used": "0",
+            "guid": "c76a22ad-3517-4bc3-88db-e5eb98d605d5",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Andrew Tate - Wikipedia",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://en.wikipedia.org/wiki/Andrew_Tate",
+            "visit_count": 0
+         }, {
+            "date_added": "13349934187993098",
+            "date_last_used": "0",
+            "guid": "711bb053-72b0-4de8-b5c0-1771bf16507c",
+            "id": "11",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Top Up Game Murah dan Cepat di VCGamers Marketplace",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.vcgamers.com/?_gl=1%2a1g3q7qk%2a_ga%2aMzQ1ODk4NjI2LjE3MDU0NjA0Njg.%2a_ga_MTS9GKD4E1%2aMTcwNTQ2MDQ2OC4xLjEuMTcwNTQ2MDU2Mi41OS4wLjA.%2a_gcl_au%2aMTE1MTM2NzgyLjE3MDU0NjA0Njg.",
+            "visit_count": 0
+         }, {
+            "date_added": "13349935088359825",
+            "date_last_used": "0",
+            "guid": "2e42d090-a400-40ef-93f8-e78cc1e6b219",
+            "id": "12",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "VALORANT - Layanan Top Up Games #1 di Indonesia",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://wibutopup.com/games/valorant",
+            "visit_count": 0
+         }, {
+            "date_added": "13350036460526242",
+            "date_last_used": "0",
+            "guid": "7b38eb1d-ab8c-4b9b-a301-9ae2f4d356c5",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Plastic Textures - Poliigon",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.poliigon.com/textures/plastic",
+            "visit_count": 0
+         }, {
+            "date_added": "13335336939067323",
+            "date_last_used": "0",
+            "guid": "68edfcfc-b94e-4c2e-b5de-9bd62c40ea2a",
+            "id": "14",
+            "name": "Form Pengumpulan Project SKL Kurikulum SMP IDN PAMIJAHAN BOGOR 2023/2024",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMEx3Ht6Mo1lzmOWWtfkZ5BzRS1876I2KxFjpCl-iMrSr9aw/viewform",
+            "visit_count": 0
+         }, {
+            "date_added": "13355893053358274",
+            "date_last_used": "0",
+            "guid": "e8deb1f4-6909-4cb3-b1b7-908fc45492e4",
+            "id": "15",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "WISUDA SLIDE DATA",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSfdoovGy18u3bl5p0UxoyVhjP1jkz1wDqV_ugDfARZYL8B3Dg/formResponse",
+            "visit_count": 0
+         }, {
+            "date_added": "13356152394851460",
+            "date_last_used": "0",
+            "guid": "b1075743-8420-4237-8b33-0c09366954ac",
+            "id": "16",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Pengumpulan Video ThanksFull Parents",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSdWf_xoaNUihH7_6mq9Q8ty7nZ3f96mKsqhsTPzwOK8_1pYlA/viewform",
+            "visit_count": 0
+         } ],
+         "date_added": "13416981205277382",
+         "date_last_used": "0",
+         "date_modified": "13356152394851460",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13416981205277382",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13416981205277382",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Workspaces",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CjEKDgiIgQISCLuFud2aAQAAEgAqGEViam5maTRiN2JFT1RER2tlMkQxcHc9PUgDoAYHEo4BCAMSiQEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SJGUxODcxOTJlLTAxZmMtNTlkYi1hNDVkLWI1Yjc3NjMzZTI5ZRgAIAAoADDm3bHnrzA44NPos/gvQODT6LP4L0oceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPVoAZQAAAADCPgJgABKtAQgVEqgBChxlcmFMVEVqZkxLUkFJemM3bkVRNlVBWmFvejA9EiQ2NDllNWFhNy00YjU2LTQ5MzQtOTlkNC1hNGQ1NGQ3NzdjMzEYACAAKAAwuovm7a0zOPqT5u2tM0D6k+btrTNKHEttUXlqbGZ4Rm1aYTlBb1NqTFpQaXZLZ1pEYz1aHyId2UhLV1MxMkdGNU5OanE0TmF6Tks2VHZ5WjZjYz1lOEjzG8I+AmAFEo4BCAUSiQEKHHdSQnJaTCs2UEE5YXZLZ2pOUDdKWERMY2Z2cz0SJGQ5NmE0ODNmLWZkZjgtNWY3YS04YjNmLTNkYjRmNTA4ZmQ1MhgAIAAoADD7vuK4kjM4vcHiuJIzQL3B4riSM0ocbm14NjVzUUR2eEk4VGdFZXYrQStudHRvU240PVoAZQAAAADCPgJgABKsAQgTEqcBChxET1hmMTNWWnJ4UFgwb0dIK0RobUxid1FrZnc9EiRiYTg2MGZhMy01MmUwLTQ4NTYtYjUwNy05NWFiOWQ5MDhlMWMYACAAKAAwtqPf2pQzONGP3dqUM0DRj93alDNKHFBrdU5VK3grYzR4K1A5VmpFQjJkdzJyV3MwRT1aHiIcZTRpRlljbCtNVWthblR6eUxPdjY1M2dZbEZrPWW/U+QZwj4CYAUSrgEIEBKpAQocVk81OExhMVdYMVRXK2tuWkZHMHdBd0hhMitRPRIkYjEwNzU3NDMtODQyMC00MjM3LThiMzMtMGMwOTM2Njk1NGFjGAAgACgAMOjR86SPMzi29IbA6DFAtvSGwOgxShxMSG03Q2NPTXZQWEFEbGo2VWJ1bkJZaW0xQ0k9WiAiHv/0REF3REtTOHIwRW54WW9UOHNDZXd4MitWR3FBPWWlhlTTwj4CYAUSrgEIDRKpAQocbVRKVmxKelQxOHF1aE12ZGIvemc5U3RCZ0FBPRIkN2IzOGViMWQtYWI4Yy00YjliLWEzMDEtOWFlMmY0ZDM1NmM1GAAgACgAMOPn39vRMTiN7N/b0TFAjezf29ExShw2djl3aytJVXVhbWs1SUxSZ3R1Q1VaYVlWVVE9WiAiHv+iQWhPbys2cThtLzhGYzNKTmxuN3htTXI2RzFBPWXVM7I0wj4CYAUSrAEIERKnAQoccVZsb0FrQ2c2UTgybFp6dGdnNWNIWFZWT2RzPRIkNTAxZGZkMmEtYzZmOS00ZTVlLThmZTAtZjllMjhhOTQxYThhGAAgACgAMKTF6IKEMzjOyOiChDNAzsjogoQzShxCOW16YTliMnVTdkZKTVRzTFJxdGcxRWg3VW89Wh4iHEFZamptMnk4TXQvQmI3dVFXaUVSdGRGRmRPMD1lAAAAAMI+AmAFEo4BCAESiQEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0SJDk2NzFjMjI2LWMzMmItNWIwZC1iODU5LTdmZTE1NjcyYWIzZBgAIAAoADDm3bHnrzA4ktPos/gvQJLT6LP4L0ocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAADCPgJgABKuAQgPEqkBChxLYi95YXdJa2RES2JEdmdWSVBtZFNwSW5uNXM9EiRlOGRlYjFmNC02OTA5LTRjYjMtYjFiNy05MDhmYzQ1NDkyZTQYACAAKAAwpqyh3Z0zOJP/scTnMUCT/7HE5zFKHGQwTDU1UFVJK1gwSjdodGtFYU1HQ0JpSW9Ucz1aICIe/+hqQXd5V3ZSdG13MW5yNnI4b3htN1RVOThQNzQ9Zaq5Qc7CPgJgBRKuAQgOEqkBChxmZUxqZlRsSlR4Sng4QUlEcHNMTDZiZXBkTlk9EiQ2OGVkZmNmYy1iOTRlLTRjMmUtYjVkZS05YmQ2MmM0MGVhMmEYACAAKAAwp6yh3Z0zOOiuvPqaMUDorrz6mjFKHHJYNmg3MSsrZmUxNjFDWDBWZlBsUUk4V2orcz1aICIe/9FCcTZZdldDVnlFMEdYbDBzbGdic1N0VGFsdVk9Zaq5Qc7CPgJgBRKtAQgSEqgBChxLNjBwaE9DakxPUTlFL3FLUkpVK29uQzZHYVk9EiRmMTNiMzRhNC0yMWRhLTQ5ZDItOTQ2ZS05OWU4MmUyMGQ5MTEYACAAKAAwv4jf2pQzOM2L39qUM0DNi9/alDNKHEthZE85a0J4LzN3dWZDWFJVVjlINHlXMjRUcz1aHyIdsmFHZG5yUGZGV0tESlJpSDYyb3JLMHZWNHJjZz1lAAAAAMI+AmAAEq0BCAwSqAEKHEp3QTRXVHNNNTNPTnpPcUlUOTJHWjM0TXJKQT0SJDJlNDJkMDkwLWE0MDAtNDBlZi05M2Y4LWU3OGNjMWU2YjIxORgAIAAoADDTyLSr0TE46c20q9ExQOnNtKvRMUocWHdGcWlkV1hzbmNPTGpkYmxtZ1U5NEI0MHpnPVofIh3/RW5wZjhSZUV2WDN1S1BHaHAweVE4OW9FUDQwPWWMdSD3wj4CYAUSrQEIFBKoAQocNCtVZ3FaWGd6K0phWGJqWU1YY0dseDVlWnZZPRIkNDdlYmI4YmItNGE3Yy00NWEzLThhNzgtYTgxYzgzZjQ3YzJkGAAgACgAMKj25J6hMzjO++SeoTNAzvvknqEzShxiNEkxRGw0ckhsTm50OVBBcGhCRE5QcVo4TU09Wh8iHbJOVzZpdC9tOGgyeUhNSVJMNE5uZS9aOFpXbXc9ZYPTEgPCPgJgBRKOAQgCEokBChxZY1NUb252RVNQd3FDczRMMmNyVmh2NjhMOTg9EiRhZmMyNjk1Zi05MWFiLTUwNjktYWEwYy1hMzQwOTQ2YzQ1MjIYACAAKAAw5t2x568wOKLT6LP4L0Ci0+iz+C9KHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAwj4CYAASrQEICxKoAQocbUNIOEFFR0g0dktKWVVmd29ycmpMa0JSbE4wPRIkNzExYmIwNTMtNzJiMC00ZGU4LWI1YzAtMTc3MWJmMTY1MDdjGAAgACgAMNDs/arRMTiH2P2q0TFAh9j9qtExShxUR0tnYTlsR09obnNvK0xKak1vWmw1ZWdaWm89Wh8iHf5IbjVwU3ErcmFlWlh0VDRmMHpWdnpwODdBSU09ZTrFJWjCPgJgBRKtAQgKEqgBChx6MnNYTGxuV3VHYjU1eEg0RjFLZDk1UFhRZE09EiRjNzZhMjJhZC0zNTE3LTRiYzMtODhkYi1lNWViOThkNjA1ZDUYACAAKAAwqKyh3Z0zOIj5v97PMUCI+b/ezzFKHCtreUovaU9LTFE0NGI1ZVJIaldHSTEvcmZRST1aHyId/W03T0hSZEN6ZnFjeVlvNGJwRHlCWHBGcjdaQT1lMIZRt8I+AmAFMAA4AA==",
+   "version": 1
+}
